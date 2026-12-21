@@ -205,8 +205,8 @@ onBeforeUnmount(() => window.removeEventListener('beforeunload', beforeUnload))
             {{ t('editor_limit', { limit: contentLimits[field.key] }) }}
           </p>
         </div>
-        <a :href="group.path" target="_blank" rel="noopener"
-          >{{ t('admin_veure_la_pagina') }}<span class="sr-only">{{ t('admin_s_obre_en_una_pestanya_nova') }}</span>{{ t('home_text_2') }}</a
+        <a class="button button-secondary" :href="group.path" target="_blank" rel="noopener"
+          >{{ t('admin_veure_la_pagina') }}<span class="sr-only">{{ t('admin_s_obre_en_una_pestanya_nova') }}</span></a
         >
       </fieldset>
       <div class="content-save">

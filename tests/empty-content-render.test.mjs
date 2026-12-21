@@ -39,7 +39,8 @@ test('home decorations remain when their associated text exists', async () => {
     home_descobreix_els_productes: 'Productes', home_text_2: '↗',
     home_a_prop_teu_2: 'A prop teu', home_01: '01 /',
   })
-  for (const visible of ['small-dot', 'Proximitat', '↗', 'card-number', 'A prop teu']) assert.ok(html.includes(visible))
+  for (const visible of ['small-dot', 'Proximitat', 'card-number', 'A prop teu']) assert.ok(html.includes(visible))
+  assert.ok(!html.includes('↗'))
 })
 
 test('empty project texts remove the note, its dot and the arrow link', async () => {

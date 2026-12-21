@@ -40,10 +40,10 @@ const displayedContent = computed(() =>
         </p>
         <div v-if="t('home_descobreix_els_productes') || t('home_el_nostre_projecte')" class="hero-actions">
           <NuxtLink v-if="t('home_descobreix_els_productes')" class="button" to="/productes"
-            >{{ t('home_descobreix_els_productes') }}<span v-if="t('home_text_2')" aria-hidden="true">{{ t('home_text_2') }}</span></NuxtLink
+            >{{ t('home_descobreix_els_productes') }}</NuxtLink
           >
-          <NuxtLink v-if="t('home_el_nostre_projecte')" class="text-link" to="/el-nostre-projecte"
-            >{{ t('home_el_nostre_projecte') }}<span v-if="t('home_text_3')" aria-hidden="true">{{ t('home_text_3') }}</span></NuxtLink
+          <NuxtLink v-if="t('home_el_nostre_projecte')" class="button button-secondary" to="/el-nostre-projecte"
+            >{{ t('home_el_nostre_projecte') }}</NuxtLink
           >
         </div>
       </div>
